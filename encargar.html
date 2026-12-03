@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>(function(){try{var V='1';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){return r.text()}).then(function(t){t=t.trim();if(t&&t!==V&&!sessionStorage.getItem('vlv'+t)){sessionStorage.setItem('vlv'+t,'1');fetch(location.href,{cache:'reload'}).then(function(){location.reload()})}}).catch(function(){})}catch(e){}})()</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Encargar · Valentyna, Celanova</title>
+<meta name="description" content="Encarga tu ramo, sombrerera o arreglo con dos días de antelación. Te lo confirmamos por WhatsApp y lo pagas al recogerlo en la tienda.">
+<meta name="theme-color" content="#3b1424">
+<meta property="og:title" content="Encargar · Valentyna, Celanova">
+<meta property="og:description" content="Encarga tu ramo, sombrerera o arreglo con dos días de antelación. Te lo confirmamos por WhatsApp y lo pagas al recogerlo en la tienda.">
+<meta property="og:image" content="img/v-02-1400.webp">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body data-page="encargar.html">
+<a class="saltar" href="#main">Saltar al contenido</a>
+<header class="cab">
+  <div class="cab-in">
+    <a class="marca" href="./?v=1" aria-label="Estudio de Flores Valentyna, inicio"><b>Valentyna</b><small>estudio de flores</small></a>
+    <button class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menú</span></button>
+    <nav id="menu" class="menu"><a href="./?v=1">Inicio</a><a href="ramos.html?v=1">Ramos</a><a href="ceremonias.html?v=1">Ceremonias</a><a href="tienda.html?v=1">La tienda</a><a class="btn btn-fr menu-cta" href="encargar.html?v=1" aria-current=page><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9" r="2.2"/><path d="M12 6.8C11 4 13 2.6 14.6 4s.4 3.9-.8 4.3M14.2 9.6c2.8-.4 3.8 1.9 2.4 3.3s-3.6.2-3.6-1.2M11.8 11.2c-.6 2.7-3.2 2.8-3.9.9s1.4-3.2 2.4-2.7M9.8 9c-2.7-1-2.2-3.5-.3-3.8s2.8 1.7 2.4 2.7M12 11.5V21M12 17c-2-2-4-2-5.5-1.5M12 19c1.5-2 3.5-2.5 5-2"/></g></svg><span>Encargar</span></a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hp hp-corta">
+  <div class="cont"><div class="hp-t"><p class="esc-k">Encargar</p><h1>Cuéntanos tu ramo.</h1><p class="hp-s">Rellena lo que sepas. Te escribimos por WhatsApp para confirmar el precio y la hora, y lo pagas al recogerlo.</p></div></div>
+</section>
+<section class="enc">
+  <div class="cont enc-g">
+    <form class="form" data-form novalidate>
+      <fieldset><legend>¿Qué quieres?</legend><div class="ops ops-g"><label class="op"><input type="radio" name="tipo" value="Ramo" checked><span>Ramo</span></label><label class="op"><input type="radio" name="tipo" value="Sombrerera"><span>Sombrerera</span></label><label class="op"><input type="radio" name="tipo" value="Ceremonia o evento"><span>Ceremonia o evento</span></label><label class="op"><input type="radio" name="tipo" value="Corona o despedida"><span>Corona o despedida</span></label></div></fieldset>
+      <fieldset><legend>Tonos</legend><div class="ops ops-t"><label class="op"><input type="radio" name="tono" value="Rosas" checked><span><i style="--c:#f2a7bd"></i>Rosas</span></label><label class="op"><input type="radio" name="tono" value="Rojos"><span><i style="--c:#b3123a"></i>Rojos</span></label><label class="op"><input type="radio" name="tono" value="Blancos"><span><i style="--c:#f6f1ea"></i>Blancos</span></label><label class="op"><input type="radio" name="tono" value="Lilas"><span><i style="--c:#b39ad6"></i>Lilas</span></label><label class="op"><input type="radio" name="tono" value="Variado"><span><i style="--c:conic-gradient(#f2a7bd,#f5d06c,#b39ad6,#f2a7bd)"></i>Variado</span></label><label class="op"><input type="radio" name="tono" value="Lo que elijáis"><span><i style="--c:#7f8f6a"></i>Lo que elijáis</span></label></div></fieldset>
+      <fieldset><legend>Tamaño</legend><div class="ops"><label class="op"><input type="radio" name="tam" value="Pequeño"><span>Pequeño</span></label><label class="op"><input type="radio" name="tam" value="Mediano" checked><span>Mediano</span></label><label class="op"><input type="radio" name="tam" value="Grande"><span>Grande</span></label><label class="op"><input type="radio" name="tam" value="Que me aconsejen"><span>Que me aconsejéis</span></label></div></fieldset>
+      <fieldset><legend>Recogida en la tienda</legend>
+        <div class="dos-c">
+          <label class="campo"><span>Día</span><input type="date" name="dia" required data-dia></label>
+          <label class="campo"><span>Hora aproximada</span><select name="franja"><option>Por la mañana</option><option>Por la tarde</option></select></label>
+        </div>
+        <p class="ayuda" data-dia-ayuda>Necesitamos dos días de antelación. Domingos cerrado; los sábados, solo mañana.</p>
+      </fieldset>
+      <fieldset><legend>Detalles</legend>
+        <label class="campo"><span>Para qué ocasión <em>(opcional)</em></span><input name="ocasion" placeholder="Cumpleaños, aniversario, Día de la Madre…"></label>
+        <label class="campo"><span>Tarjeta con mensaje <em>(opcional)</em></span><textarea name="tarjeta" rows="2" maxlength="160" placeholder="Lo escribimos en una tarjeta y va con el ramo"></textarea></label>
+        <label class="campo"><span>Presupuesto aproximado <em>(opcional)</em></span><input name="presu" inputmode="numeric" placeholder="Por ejemplo, 40 €"></label>
+      </fieldset>
+      <fieldset><legend>Tus datos</legend>
+        <div class="dos-c">
+          <label class="campo"><span>Nombre</span><input name="nombre" autocomplete="name" required></label>
+          <label class="campo"><span>Teléfono</span><input name="tel" type="tel" autocomplete="tel" inputmode="tel" required pattern="[0-9 +]{9,}"></label>
+        </div>
+      </fieldset>
+      <p class="error" data-error hidden></p>
+      <button class="btn btn-fr btn-gr" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Enviar el encargo por WhatsApp</span></button>
+      <p class="ayuda">Se abre WhatsApp con tu encargo escrito; solo tienes que darle a enviar. No se paga nada en la web.</p>
+    </form>
+    <aside class="tk-w" aria-label="Resumen del encargo">
+      <div class="tk">
+        <p class="tk-c tk-m">VALENTYNA</p>
+        <p class="tk-c">ESTUDIO DE FLORES</p>
+        <p class="tk-c tk-p">Rúa Celso Emilio Ferreiro, 2<br>32800 Celanova · Tel. 613 28 76 50</p>
+        <p class="tk-sep"></p>
+        <p class="tk-l"><span>ENCARGO</span><span data-r="ahora">—</span></p>
+        <p class="tk-sep"></p>
+        <p class="tk-l tk-b"><span data-r="tipo">Ramo</span><span>1 ud</span></p>
+        <p class="tk-l"><span>&nbsp;&nbsp;Tonos</span><span data-r="tono">Rosas</span></p>
+        <p class="tk-l"><span>&nbsp;&nbsp;Tamaño</span><span data-r="tam">Mediano</span></p>
+        <p class="tk-l" data-r-fila="ocasion" hidden><span>&nbsp;&nbsp;Ocasión</span><span data-r="ocasion"></span></p>
+        <p class="tk-l" data-r-fila="tarjeta" hidden><span>&nbsp;&nbsp;Tarjeta</span><span>Sí</span></p>
+        <p class="tk-l" data-r-fila="presu" hidden><span>&nbsp;&nbsp;Presupuesto</span><span data-r="presu"></span></p>
+        <p class="tk-sep"></p>
+        <p class="tk-l"><span>RECOGIDA</span><span data-r="dia">Elige día</span></p>
+        <p class="tk-l"><span></span><span data-r="franja">Por la mañana</span></p>
+        <p class="tk-l"><span>CLIENTE</span><span data-r="nombre">—</span></p>
+        <p class="tk-l"><span>TEL.</span><span data-r="tel">—</span></p>
+        <p class="tk-sep tk-doble"></p>
+        <p class="tk-c tk-b">* PENDIENTE DE CONFIRMAR *</p>
+        <p class="tk-c tk-p">Te confirmamos precio y hora por WhatsApp<br>Se paga al recoger en la tienda</p>
+        <p class="tk-bar" aria-hidden="true"></p>
+        <p class="tk-c tk-p">¡Gracias!</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="pie">
+  <div class="cont">
+    <div class="pie-top">
+      <p class="pie-t">¿Tienes una fecha en mente? Encárgalo con dos días.</p>
+      <a class="btn btn-claro" href="encargar.html?v=1"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9" r="2.2"/><path d="M12 6.8C11 4 13 2.6 14.6 4s.4 3.9-.8 4.3M14.2 9.6c2.8-.4 3.8 1.9 2.4 3.3s-3.6.2-3.6-1.2M11.8 11.2c-.6 2.7-3.2 2.8-3.9.9s1.4-3.2 2.4-2.7M9.8 9c-2.7-1-2.2-3.5-.3-3.8s2.8 1.7 2.4 2.7M12 11.5V21M12 17c-2-2-4-2-5.5-1.5M12 19c1.5-2 3.5-2.5 5-2"/></g></svg><span>Encargar un ramo</span></a>
+    </div>
+    <div class="pie-g">
+      <div><p class="pie-marca">Valentyna</p><p>Estudio de flores en Celanova. Ramos, sombrereras y flores para ceremonias.</p></div>
+      <div><h3>Dónde</h3><p><a href="https://www.google.com/maps/place/estudio+de+flores+%E2%80%9CVALENTYNA%E2%80%9D/@42.1531227,-7.9569921,17z/data=!4m6!3m5!1s0xd25510037a9c28f:0xd17a01515bfe7508!8m2!3d42.1531227!4d-7.9569921" target="_blank" rel="noopener">Rúa Celso Emilio Ferreiro, 2, bajo<br>32800 Celanova, Ourense</a></p></div>
+      <div><h3>Horario</h3><p>Lunes a viernes, 9:00 – 19:00<br>Sábado, 9:00 – 14:30<br>Domingo cerrado</p></div>
+      <div><h3>Contacto</h3><p><a href="tel:+34613287650">613 28 76 50</a><br><a href="https://wa.me/34613287650" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.instagram.com/flores_celanova/" target="_blank" rel="noopener">Instagram</a></p></div>
+    </div>
+    <p class="pie-leg">Web de muestra · Los encargos se confirman por WhatsApp o teléfono, se pagan y se recogen en la tienda.</p>
+  </div>
+</footer>
+<script id="hor-datos" type="application/json">{"1": [[540, 1140]], "2": [[540, 1140]], "3": [[540, 1140]], "4": [[540, 1140]], "5": [[540, 1140]], "6": [[540, 870]], "0": []}</script>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
