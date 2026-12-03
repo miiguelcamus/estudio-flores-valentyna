@@ -347,3 +347,8 @@ legend{float:left;width:100%;font:500 1.35rem var(--serif);margin-bottom:14px}
 .gal.todas+.gal-mas{display:none}
 @media (min-width:761px){.fl{width:min(16vw,30vh,250px)}}
 @media (min-width:761px) and (max-height:820px){.fl:nth-child(7){display:none}.esc-t{font-size:min(15vw,24vh)}}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-standard-normal.woff2) format("woff2");font-weight:300 800;font-style:normal;font-display:swap}
+.voces h2,.vz p{font-family:"Newsreader",Georgia,serif;letter-spacing:-.005em}
+.voces h2{font-weight:500}
+.vz p{font-weight:400;font-size:1.22rem;line-height:1.45}
+.vz:first-child p{font-size:1.45rem}
